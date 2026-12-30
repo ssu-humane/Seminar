@@ -12,6 +12,7 @@ Below is the list of discussed papers and presentation materials (in Korean).
 
 |발표 날짜|제목|발행 연월|Venue|발제자|
 |----|----|----|----|----|
+|[261230](https://github.com/ssu-humane/Seminar/blob/main/2026/20261230_DEFAME_Dynamic%20Evidencebased%20FAct-checking%20with%20Multimodal%20Experts_%EC%B5%9C%EA%B7%9C%EC%A0%95.pdf)|[DEFAME: Dynamic Evidence-based FAct-checking with Multimodal Experts](https://proceedings.mlr.press/v267/braun25b.html)|2025-06|ICML|최규정|
 |[261218](https://github.com/ssu-humane/Seminar/blob/main/2026/20261218_Are%20Evaluation%20Outcomes%20Artifacts%20of%20Design%20Choices_%20Evidence%20from%201%2C134%20Counterfactual%20Resume%20Screening%20Studies_%EC%B5%9C%EC%A2%85%ED%98%84.pdf)|[Are Evaluation Outcomes Artifacts of Design Choices? Evidence from 1,134 Counterfactual Resume Screening Studies](https://openreview.net/forum?id=sy5IWI4jWC)|2026-09|NeurIPS|최종현|
 |[261211](https://github.com/ssu-humane/Seminar/blob/main/2026/20261211_LLM-Based%20Adversarial%20Persuasion%20Attacks%20on%20Fact-Checking%20Systems_%EA%B3%A0%EA%B2%BD%EB%B9%88.pdf)|[LLM-Based Adversarial Persuasion Attacks on Fact-Checking Systems](https://aclanthology.org/2026.emnlp-main.86/)|2026-10|EMNLP|고경빈|
 |[261204](https://github.com/ssu-humane/Seminar/blob/main/2026/20261204_Controllable%20LLM%20Reasoning%20via%20Sparse%20Autoencoder-Based%20Steering_%EC%B5%9C%EC%A2%85%ED%98%84.pdf)|[Controllable LLM Reasoning via Sparse Autoencoder-Based Steering](https://aclanthology.org/2026.acl-long.974/)|2026-07|ACL|최종현|
